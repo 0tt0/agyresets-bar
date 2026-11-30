@@ -38,15 +38,7 @@ It refreshes every 2 minutes; a failed request keeps the last good data and offe
 
 ## Development
 
-The `.bar` file is a build artifact — the source lives in `src/` and is bundled with esbuild; third-party libraries are imported at runtime from esm.sh (`lucide` for icons, `dayjs` for time formatting), so the `.bar` declares an `https://esm.sh` network grant.
-
-```sh
-pnpm install  # esbuild (dev dependency)
-pnpm build    # bundle src/ into agy-resets.bar
-pnpm check    # validate the committed .bar: XML, script syntax, build freshness
-```
-
-For smoke testing, a rendering harness (real API fixtures, mocked `$metrix`/`fetch`, both languages, error/retry, refresh dedup, timezone persistence, notification arming) lives outside the repo in `/tmp` and is run against the built `.bar`'s CDATA script.
+See [AGENTS.md](AGENTS.md) for the architecture, the explicit state machines, the dependency policy (esm.sh at runtime) and the host quirks this project works around.
 
 ## Credits & license
 

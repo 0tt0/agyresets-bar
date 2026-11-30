@@ -3,7 +3,16 @@
 // zh* → 中文，其余 → 英文；无 languagechange 事件，切换系统/宿主语言后需重载看板才生效。
 // 注：agyresets.com 是英文站，框架文案按语言翻译，公告 text 原样展示。
 
-export const LANG = String(navigator.language || "en").toLowerCase().startsWith("zh") ? "zh" : "en";
+// 语言跟随宿主：初始取 navigator.language，读到 app.locale 后覆盖
+let lang = String(navigator.language || "en").toLowerCase().startsWith("zh") ? "zh" : "en";
+
+export const LANG = () => lang;
+
+export function setLang(locale) {
+  const tag = String(locale || "").toLowerCase();
+  if (tag.startsWith("zh")) lang = "zh";
+  else if (/^[a-z]{2}(-|$)/.test(tag)) lang = "en";
+}
 
 // agyresets.com 无本地化路径，两种语言都取主站
 export const SITE = "https://agyresets.com";
@@ -112,6 +121,6 @@ const I18N = {
 };
 
 export const t = (key, ...args) => {
-  const v = (I18N[LANG] || {})[key];
+  const v = (I18N[lang] || {})[key];
   return v === undefined ? key : (typeof v === "function" ? v(...args) : v);
 };

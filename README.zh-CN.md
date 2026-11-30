@@ -38,15 +38,7 @@ GitHub 渲染 Markdown 时会剥离自定义协议，所以这里以可复制文
 
 ## 开发
 
-`.bar` 文件是构建产物——源码在 `src/`，用 esbuild 打包（不落库第三方代码；脚本除 agyresets.com API 外不加载任何东西）。
-
-```sh
-pnpm install  # 安装 esbuild（开发依赖）
-node build.mjs     # 打包 src/ 生成 agy-resets.bar
-node build.mjs --check   # 校验仓库内 .bar：XML 良构、脚本语法、构建新鲜度
-```
-
-冒烟测试（真实 API fixture、mock 的 `$metrix`/`fetch`、双语渲染、失败重试、刷新去重、时区持久化、通知武装）放在仓库外的 `/tmp`，对构建产物 CDATA 脚本运行。
+架构分层、显式状态机、依赖策略（运行时从 esm.sh 引入）以及踩过的宿主坑，见 [AGENTS.md](AGENTS.md)。
 
 ## 来源与许可
 
