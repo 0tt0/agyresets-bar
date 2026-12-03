@@ -1,8 +1,10 @@
 # AGY Resets Bar
 
+**English** · [简体中文](README.zh-CN.md)
+
 Never miss an Antigravity quota reset again.
 
-A menu bar dashboard for [Metrix.Bar](https://metrix.bar) that watches Google Antigravity (Gemini/Argon) reset announcements from [agyresets.com](https://agyresets.com) and tells you when one lands. Data comes from the public agyresets.com API (watching @_mohansolo); this project is not affiliated with Google or Antigravity. [中文说明](README.zh-CN.md)
+A menu bar dashboard for [Metrix.Bar](https://metrix.bar) that watches Google Antigravity (Gemini/Argon) reset announcements from [agyresets.com](https://agyresets.com) and tells you when one lands. Data comes from the public agyresets.com API (watching @_mohansolo); this project is not affiliated with Google or Antigravity.
 
 ## Install
 

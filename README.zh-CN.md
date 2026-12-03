@@ -1,8 +1,10 @@
 # AGY Resets Bar
 
+[English](README.md) · **简体中文**
+
 Antigravity 额度什么时候重置，你不用再盯着官网刷新。
 
-一个常驻菜单栏的 [Metrix.Bar](https://metrix.bar) 看板，盯着 Google Antigravity（Gemini/Argon）的重置公告，一有动静就告诉你。数据来自 [agyresets.com](https://agyresets.com) 的公开 API（监听 @_mohansolo），与 Google/Antigravity 无隶属关系。[English](README.md)
+一个常驻菜单栏的 [Metrix.Bar](https://metrix.bar) 看板，盯着 Google Antigravity（Gemini/Argon）的重置公告，一有动静就告诉你。数据来自 [agyresets.com](https://agyresets.com) 的公开 API（监听 @_mohansolo），与 Google/Antigravity 无隶属关系。
 
 ## 安装
 
