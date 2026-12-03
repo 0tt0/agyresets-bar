@@ -1,12 +1,14 @@
 <bar protocol-version="0"
      id="agy-resets"
      title="AGY Resets"
-     version="0.3.1"
+     version="0.4.0"
      license="Apache-2.0"
      category="ai"
      refresh="2m"
      placements="menubar"
      open-mode="flyout"
+     pause-on-battery="true"
+     notch="true"
      description="Track Antigravity quota reset announcements from agyresets.com and get notified when a new one drops."
      homepage="https://github.com/0tt0/agyresets-bar"
      icon="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEzNiAxMzYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHN0eWxlPi5mYXYtYmcgeyBmaWxsOiAjRkZGRkZGOyB9QG1lZGlhIChwcmVmZXJzLWNvbG9yLXNjaGVtZTogZGFyaykgey5mYXYtYmcgeyBmaWxsOiAjMDAwMDAwOyB9fTwvc3R5bGU+PGNpcmNsZSBjbGFzcz0iZmF2LWJnIiBjeD0iNjgiIGN5PSI2OCIgcj0iNjUiIGZpbGw9IiNGRkZGRkYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMiAxMCkiPjxwYXRoIGQ9Ik04OS42OTkyIDkzLjY5NUM5NC4zNjU5IDk3LjE5NSAxMDEuMzY2IDk0Ljg2MTcgOTQuOTQ5MiA4OC40NDVDNzUuNjk5MiA2OS43NzgzIDc5Ljc4MjUgMTguNDQ1IDU1Ljg2NTkgMTguNDQ1QzMxLjk0OTIgMTguNDQ1IDM2LjAzMjUgNjkuNzc4MyAxNi43ODI1IDg4LjQ0NUM5Ljc4MjUxIDk1LjQ0NSAxNy4zNjU4IDk3LjE5NSAyMi4wMzI1IDkzLjY5NUM0MC4xMTU5IDgxLjQ0NSAzOC45NDkyIDU5Ljg2MTcgNTUuODY1OSA1OS44NjE3QzcyLjc4MjUgNTkuODYxNyA3MS42MTU5IDgxLjQ0NSA4OS42OTkyIDkzLjY5NVoiIGZpbGw9IiMzMTg2RkYiLz48bWFzayBpZD0iYWdfZmF2X20iIHN0eWxlPSJtYXNrLXR5cGU6YWxwaGEiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHg9IjEzIiB5PSIxOCIgd2lkdGg9Ijg1IiBoZWlnaHQ9Ijc4Ij48cGF0aCBkPSJNODkuNjk5MiA5My42OTVDOTQuMzY1OSA5Ny4xOTUgMTAxLjM2NiA5NC44NjE3IDk0Ljk0OTIgODguNDQ1Qzc1LjY5OTIgNjkuNzc4MyA3OS43ODI1IDE4LjQ0NSA1NS44NjU5IDE4LjQ0NUMzMS45NDkyIDE4LjQ0NSAzNi4wMzI1IDY5Ljc3ODMgMTYuNzgyNSA4OC40NDVDOS43ODI1MSA5NS40NDUgMTcuMzY1OCA5Ny4xOTUgMjIuMDMyNSA5My42OTVDNDAuMTE1OSA4MS40NDUgMzguOTQ5MiA1OS44NjE3IDU1Ljg2NTkgNTkuODYxN0M3Mi43ODI1IDU5Ljg2MTcgNzEuNjE1OSA4MS40NDUgODkuNjk5MiA5My42OTVaIiBmaWxsPSJibGFjayIvPjwvbWFzaz48ZyBtYXNrPSJ1cmwoI2FnX2Zhdl9tKSI+PGcgZmlsdGVyPSJ1cmwoI2FnX2Zhdl9mMCkiPjxlbGxpcHNlIGN4PSIyMi43ODczIiBjeT0iMjYuODA5OCIgcng9IjIyLjc4NzMiIHJ5PSIyNi44MDk4IiB0cmFuc2Zvcm09Im1hdHJpeCgtMC4xMTI3ODQgMC45OTM2MiAtMC45OTM2MiAtMC4xMTI3ODEgNjYuMjQ3MyAtMTUuNTM0NCkiIGZpbGw9IiNGRkU0MzIiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI2FnX2Zhdl9mMSkiPjxlbGxpcHNlIGN4PSI5Ni40OTEiIGN5PSIzNS4xMjMxIiByeD0iMjkuNTAwNyIgcnk9IjMwLjE0OTIiIHRyYW5zZm9ybT0icm90YXRlKDc2LjkyNDMgOTYuNDkxIDM1LjEyMzEpIiBmaWxsPSIjRkM0MTNEIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNhZ19mYXZfZjIpIj48ZWxsaXBzZSBjeD0iOS4wMjk4OCIgY3k9IjQxLjY2NDciIHJ4PSIzMC44MzIiIHJ5PSIzOS45NDE3IiB0cmFuc2Zvcm09InJvdGF0ZSg3NC4xMjU3IDkuMDI5ODggNDEuNjY0NykiIGZpbGw9IiMwMEI5NUMiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI2FnX2Zhdl9mMykiPjxlbGxpcHNlIGN4PSIxMS4yMjEyIiBjeT0iNDIuODkxNSIgcng9IjMwLjIyIiByeT0iMzMuMjY5NSIgdHJhbnNmb3JtPSJyb3RhdGUoNDUuNjA2NSAxMS4yMjEyIDQyLjg5MTUpIiBmaWxsPSIjMDBCOTVDIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNhZ19mYXZfZjQpIj48ZWxsaXBzZSBjeD0iNzUuNzU0NiIgY3k9IjEwNC44MjIiIHJ4PSIyOS4wMTc3IiByeT0iMjcuOTQzIiB0cmFuc2Zvcm09InJvdGF0ZSg3Ni45MjQzIDc1Ljc1NDYgMTA0LjgyMikiIGZpbGw9IiMzMTg2RkYiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI2FnX2Zhdl9mNSkiPjxlbGxpcHNlIGN4PSIzMy41NjYxIiBjeT0iMzUuNDA0MyIgcng9IjMzLjU2NjEiIHJ5PSIzNS40MDQzIiB0cmFuc2Zvcm09Im1hdHJpeCgtMC40MDk1MzkgMC45MTIyOTMgLTAuOTEyMjk0IC0wLjQwOTUzNyAxMDEuMjUgLTE1LjE2NzQpIiBmaWxsPSIjRkJCQzA0Ii8+PC9nPjxnIGZpbHRlcj0idXJsKCNhZ19mYXZfZjYpIj48cGF0aCBkPSJNMi41NjgwMiAxNDkuNjk1Qy0xNS44MTE2IDE0Mi40OCAxNS41OTg3IDgzLjExNjMgMjMuNDA5MyA2My4yMjAzQzMxLjIyIDQzLjMyNDQgNTIuNDUxNCAzMy4wNDQ3IDcwLjgzMSA0MC4yNkM4OS4yMTA3IDQ3LjQ3NTMgMTEwLjk5NiA4Ny4yMTYyIDEwMy4xODUgMTA3LjExMkM5NS4zNzQyIDEyNy4wMDggMjAuOTQ3NyAxNTYuOTEgMi41NjgwMiAxNDkuNjk1WiIgZmlsbD0iIzMxODZGRiIvPjwvZz48ZyBmaWx0ZXI9InVybCgjYWdfZmF2X2Y3KSI+PHBhdGggZD0iTTExMy45MzQgNzUuODA3OUMxMDkuMDEzIDgxLjU1MDkgOTYuMTcyNCA3OC42MjI0IDg1LjI1MyA2OS4yNjY3Qzc0LjMzMzUgNTkuOTExIDY5LjQ3MDQgNDcuNjcxMSA3NC4zOTEgNDEuOTI4Qzc5LjMxMTYgMzYuMTg1IDkyLjE1MjUgMzkuMTEzNiAxMDMuMDcyIDQ4LjQ2OTJDMTEzLjk5MSA1Ny44MjQ5IDExOC44NTUgNzAuMDY0OCAxMTMuOTM0IDc1LjgwNzlaIiBmaWxsPSIjNzQ5QkZGIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNhZ19mYXZfZjgpIj48ZWxsaXBzZSBjeD0iOTIuNjExIiBjeT0iMjMuNzk2MiIgcng9IjQ0LjI0MTEiIHJ5PSIyNy41MDE2IiB0cmFuc2Zvcm09InJvdGF0ZSgzNC4wNzYzIDkyLjYxMSAyMy43OTYyKSIgZmlsbD0iI0ZDNDEzRCIvPjwvZz48ZyBmaWx0ZXI9InVybCgjYWdfZmF2X2Y5KSI+PGVsbGlwc2UgY3g9IjIzLjQ5NDkiIGN5PSIyOS41ODg3IiByeD0iMjMuNzA3MSIgcnk9IjEzLjc4NjkiIHRyYW5zZm9ybT0icm90YXRlKDExMi41MTYgMjMuNDk0OSAyOS41ODg3KSIgZmlsbD0iI0ZGRUU0OCIvPjwvZz48L2c+PC9nPjxkZWZzPjxmaWx0ZXIgaWQ9ImFnX2Zhdl9mMCIgeD0iMi40OTM0OCIgeT0iLTI2LjU0MjMiIHdpZHRoPSI2OS4wODk5IiBoZWlnaHQ9IjYxLjI1MjUiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIzLjg5MDM0Ii8+PC9maWx0ZXI+PGZpbHRlciBpZD0iYWdfZmF2X2YxIiB4PSIyOC43NTI0IiB5PSItMzIuMDMzMyIgd2lkdGg9IjEzNS40NzciIGhlaWdodD0iMTM0LjMxMyIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjE4LjgwNzgiLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJhZ19mYXZfZjIiIHg9Ii02Mi4yODg0IiB5PSItMjEuOTI1MyIgd2lkdGg9IjE0Mi42MzciIGhlaWdodD0iMTI3LjE4IiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMTUuOTg4NCIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9ImFnX2Zhdl9mMyIgeD0iLTUyLjU2OTciIHk9Ii0yMC44MzQ2IiB3aWR0aD0iMTI3LjU4MiIgaGVpZ2h0PSIxMjcuNDUyIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMTUuOTg4NCIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9ImFnX2Zhdl9mNCIgeD0iMTcuMzYxOSIgeT0iNDUuNDY0NiIgd2lkdGg9IjExNi43ODYiIGhlaWdodD0iMTE4LjcxNSIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjE1LjE5MzciLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJhZ19mYXZfZjUiIHg9Ii03LjQ0NzY1IiB5PSItNjAuNDczNyIgd2lkdGg9IjEyNS4zMDMiIGhlaWdodD0iMTIyLjg1OCIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjEzLjc2OTgiLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJhZ19mYXZfZjYiIHg9Ii0yNy43MDg2IiB5PSIxMy4zNTk3IiB3aWR0aD0iMTU3LjExOSIgaGVpZ2h0PSIxNjIuMDI5IiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMTIuMjk3Ii8+PC9maWx0ZXI+PGZpbHRlciBpZD0iYWdfZmF2X2Y3IiB4PSI1MC40NjM4IiB5PSIxNi45ODEiIHdpZHRoPSI4Ny4zOTczIiBoZWlnaHQ9IjgzLjc3MzgiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxMS4wMDM2Ii8+PC9maWx0ZXI+PGZpbHRlciBpZD0iYWdfZmF2X2Y4IiB4PSIzNC4yNjA0IiB5PSItMjguNDU3IiB3aWR0aD0iMTE2LjcwMSIgaGVpZ2h0PSIxMDQuNTA2IiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iOS4yOTM4NSIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9ImFnX2Zhdl9mOSIgeD0iLTE1LjE1MjIiIHk9Ii0xNS45NDkzIiB3aWR0aD0iNzcuMjk0MSIgaGVpZ2h0PSI5MS4wNzYiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxMS41MDI3Ii8+PC9maWx0ZXI+PC9kZWZzPjwvc3ZnPg==">
@@ -23,8 +25,8 @@
            type="bool"
            default="true"
            label="New reset alerts"
-           help="Send a system notification when a new reset announcement appears.">
-      <locale lang="zh-Hans" label="新重置提醒" help="检测到新的额度重置公告时发送系统通知。" />
+           help="Notify when a new reset announcement appears. Turned off, no notification is posted; new announcements still show up in the panel and menu.">
+      <locale lang="zh-Hans" label="新重置提醒" help="检测到新的额度重置公告时提醒；关闭后不再弹通知，公告仍会出现在面板与菜单里。" />
     </input>
   </inputs>
 
@@ -42,6 +44,9 @@ var SHOT_HEIGHT = 722;
 var API = "https://agyresets.com/api/v1";
 var SITE = "https://agyresets.com";
 var FEED_COUNT = 3;
+var MENU_COUNT = 3;
+var TRAY_CHART_DAYS = 30;
+var ACTIVITY_MS = 30 * 6e4;
 
 // src/i18n.js
 var lang = String(navigator.language || "en").toLowerCase().startsWith("zh") ? "zh" : "en";
@@ -100,6 +105,9 @@ var I18N = {
     "\u622A\u56FE\u6210\u529F": "\u5DF2\u590D\u5236\u622A\u56FE",
     "\u622A\u56FE\u5931\u8D25": (msg) => "\u622A\u56FE\u5931\u8D25\uFF1A" + msg,
     "\u6258\u76D8\u6700\u8FD1\u91CD\u7F6E": "\u6700\u8FD1\u91CD\u7F6E ",
+    "\u83DC\u5355\u6700\u65B0\u516C\u544A": "\u6700\u65B0\u516C\u544A",
+    "\u83DC\u5355\u65E0\u516C\u544A": "\u6682\u65E0\u516C\u544A",
+    "\u83DC\u5355\u672A\u8BFB\u516C\u544A": (n) => n + " \u6761\u672A\u8BFB",
     "\u83DC\u5355\u6253\u5F00\u5B98\u7F51": "\u6253\u5F00 agyresets.com"
   },
   en: {
@@ -149,6 +157,9 @@ var I18N = {
     "\u622A\u56FE\u6210\u529F": "Screenshot copied",
     "\u622A\u56FE\u5931\u8D25": (msg) => "Screenshot failed: " + msg,
     "\u6258\u76D8\u6700\u8FD1\u91CD\u7F6E": "last reset ",
+    "\u83DC\u5355\u6700\u65B0\u516C\u544A": "Latest announcement",
+    "\u83DC\u5355\u65E0\u516C\u544A": "No announcements",
+    "\u83DC\u5355\u672A\u8BFB\u516C\u544A": (n) => n + " unread",
     "\u83DC\u5355\u6253\u5F00\u5B98\u7F51": "Open agyresets.com"
   }
 };
@@ -204,9 +215,29 @@ async function fetchAll() {
   return { status: status(st), resets };
 }
 
+// src/time.js
+import dayjs from "https://esm.sh/dayjs";
+import relativeTime from "https://esm.sh/dayjs/plugin/relativeTime";
+import "https://esm.sh/dayjs/locale/zh-cn";
+dayjs.extend(relativeTime);
+var at = (value) => dayjs(value).locale(LANG() === "zh" ? "zh-cn" : "en");
+var relTime = (iso) => at(iso).isValid() ? at(iso).fromNow() : "\u2014";
+var absTime = (iso, utc = false) => {
+  const d = at(iso);
+  if (!d.isValid()) return "\u2014";
+  return `${(utc ? d.utc() : d).format("YYYY-MM-DD HH:mm")}${utc ? " UTC" : ""}`;
+};
+var pad2 = (n) => String(n).padStart(2, "0");
+var hhmm = (ts) => dayjs(ts).format("HH:mm");
+var daysSince = (iso) => at(iso).isValid() ? dayjs().diff(at(iso), "day", true) : null;
+var fmtDays = (v) => String(v >= 10 ? Math.round(v) : Math.round(v * 10) / 10);
+var monthLabel = (month) => dayjs().month(month).locale(LANG() === "zh" ? "zh-cn" : "en").format("MMM");
+var monthLabelWidth = () => LANG() === "zh" ? 26 : 30;
+
 // src/store.js
 var SNAP_KEY = "snapshot.v1";
 var TZ_KEY = "tz";
+var READ_KEY = "readId";
 var state = {
   status: null,
   // /status 归一结果
@@ -219,6 +250,14 @@ var state = {
   lastLoadedAt: 0,
   seenId: "",
   // 通知武装
+  readId: "",
+  // 已读基线（未读 = 比它新的条数）
+  trayContent: false,
+  // 托盘点阵/迷你图能力（render 只同步读布尔值）
+  notifyEnabled: true,
+  // 「新重置提醒」开关的缓存（reload() 不带 env，不能现场读 inputs）
+  activity: null,
+  // 刘海 activity：{ id, expiresAt }
   tz: "local",
   sharing: false
 };
@@ -243,8 +282,21 @@ if (cached && cached.status) {
   state.fetch = "ready";
 }
 state.tz = read(TZ_KEY, "local") === "utc" ? "utc" : "local";
+state.readId = read(READ_KEY, "") || "";
 var loading = () => state.fetch === "loading";
 var isSharing = () => state.sharing;
+var unreadCount = () => {
+  if (!state.readId) return 0;
+  const index = state.resets.findIndex((item) => item.id === state.readId);
+  return index < 0 ? 0 : index;
+};
+var supports = async (feature) => {
+  try {
+    return typeof $metrix.caniuse === "function" && Boolean(await $metrix.caniuse(feature));
+  } catch {
+    return false;
+  }
+};
 var phase = () => state.status ? "ready" : state.fetch === "error" ? "problem" : "loading";
 var openSite = () => $metrix.openURL(SITE);
 function setTz(value) {
@@ -252,8 +304,17 @@ function setTz(value) {
   write(TZ_KEY, value);
   $metrix.invalidate();
 }
+function markRead() {
+  const latest = state.status && state.status.latest;
+  if (!latest || !latest.id || latest.id === state.readId) return;
+  state.readId = latest.id;
+  write(READ_KEY, latest.id);
+  $metrix.invalidate();
+}
 var inflight = null;
 async function load(env) {
+  state.trayContent = await supports("render.tray.content");
+  if (env && env.inputs) state.notifyEnabled = env.inputs.notifyEnabled !== false;
   try {
     setLang(await $metrix.system("app.locale"));
   } catch {
@@ -265,17 +326,32 @@ async function load(env) {
   state.lastLoadedAt = Date.now();
   state.fetch = "ready";
   write(SNAP_KEY, { status: status2, resets, at: state.lastLoadedAt });
+  if (!state.readId && status2.latest && status2.latest.id) {
+    state.readId = status2.latest.id;
+    write(READ_KEY, state.readId);
+  }
   notify(env, status2.latest);
 }
 function notify(env, latest) {
   if (!latest || !latest.id) return;
   const changed = state.seenId && state.seenId !== latest.id;
-  const enabled = !(env && env.inputs && env.inputs.notifyEnabled === false);
-  if (changed && enabled) {
-    const body = latest.text.length > 120 ? `${latest.text.slice(0, 117)}\u2026` : latest.text;
-    const note = new Notification(t("\u901A\u77E5\u6807\u9898"), { body: body || t("\u901A\u77E5\u515C\u5E95"), tag: "reset" });
-    if (latest.url) note.onclick = () => $metrix.openURL(latest.url);
-    $metrix.toast(t("\u901A\u77E5\u6807\u9898"));
+  const enabled = state.notifyEnabled !== false;
+  if (changed) {
+    state.activity = { id: `agy-${latest.id}`, expiresAt: Date.now() + ACTIVITY_MS };
+    if (enabled) {
+      const body = latest.text.length > 120 ? `${latest.text.slice(0, 117)}\u2026` : latest.text;
+      const note = new Notification(t("\u901A\u77E5\u6807\u9898"), {
+        body: body || t("\u901A\u77E5\u515C\u5E95"),
+        subtitle: relTime(latest.at),
+        tag: `agy-resets-${latest.id}`,
+        group: "agy-resets"
+      });
+      if (latest.url) note.onclick = () => $metrix.openURL(latest.url);
+      try {
+        if (typeof $metrix.toast === "function") $metrix.toast(t("\u901A\u77E5\u6807\u9898"));
+      } catch {
+      }
+    }
   }
   state.seenId = latest.id;
 }
@@ -331,25 +407,6 @@ var lucide = (name) => {
   const body = node.map(([tag, attrs]) => `<${tag} ${Object.entries(attrs).map(([k, v]) => `${k}="${v}"`).join(" ")} />`).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
 };
-
-// src/time.js
-import dayjs from "https://esm.sh/dayjs";
-import relativeTime from "https://esm.sh/dayjs/plugin/relativeTime";
-import "https://esm.sh/dayjs/locale/zh-cn";
-dayjs.extend(relativeTime);
-var at = (value) => dayjs(value).locale(LANG() === "zh" ? "zh-cn" : "en");
-var relTime = (iso) => at(iso).isValid() ? at(iso).fromNow() : "\u2014";
-var absTime = (iso, utc = false) => {
-  const d = at(iso);
-  if (!d.isValid()) return "\u2014";
-  return `${(utc ? d.utc() : d).format("YYYY-MM-DD HH:mm")}${utc ? " UTC" : ""}`;
-};
-var pad2 = (n) => String(n).padStart(2, "0");
-var hhmm = (ts) => dayjs(ts).format("HH:mm");
-var daysSince = (iso) => at(iso).isValid() ? dayjs().diff(at(iso), "day", true) : null;
-var fmtDays = (v) => String(v >= 10 ? Math.round(v) : Math.round(v * 10) / 10);
-var monthLabel = (month) => dayjs().month(month).locale(LANG() === "zh" ? "zh-cn" : "en").format("MMM");
-var monthLabelWidth = () => LANG() === "zh" ? 26 : 30;
 
 // src/ui/theme.js
 import htm from "https://esm.sh/htm";
@@ -493,13 +550,17 @@ function Stats() {
     ${tile(C.SKY, t("\u7EDF\u8BA1\u6700\u957F"), s && s.longestGapDays != null ? t("\u7EDF\u8BA1\u5929\u6570\u503C", s.longestGapDays) : "\u2014")}
   </Grid>`;
 }
-function Calendar() {
-  const marks = {};
+var resetCounts = () => {
+  const counts = /* @__PURE__ */ new Map();
   for (const r of state.resets) {
     if (!r.at) continue;
     const key = r.at.slice(0, 10);
-    if (!(key in marks)) marks[key] = true;
+    counts.set(key, (counts.get(key) || 0) + 1);
   }
+  return counts;
+};
+function Calendar() {
+  const marks = resetCounts();
   const today = /* @__PURE__ */ new Date();
   const todayKey = `${today.getFullYear()}-${pad2(today.getMonth() + 1)}-${pad2(today.getDate())}`;
   const rows = [];
@@ -511,9 +572,9 @@ function Calendar() {
     for (let day = 1; day <= days; day += 1) {
       const key = prefix + pad2(day);
       cells.push(html`<Box aspectRatio=${1} radius=${2} grow=${1} basis=${0} shrink=${1}
-        background=${marks[key] ? C.ACCENT : C.TILE}
+        background=${marks.has(key) ? C.ACCENT : C.TILE}
         opacity=${key > todayKey ? 0.35 : 1}
-        tooltip=${t("\u65E5\u5386\u683C\u63D0\u793A", key, marks[key])}
+        tooltip=${t("\u65E5\u5386\u683C\u63D0\u793A", key, marks.has(key) ? t("\u65E5\u5386\u91CD\u7F6E") : "")}
         ...${key === todayKey ? { border: [1, C.TODAY] } : {}} />`);
     }
     rows.push(html`<Row gap=${8} alignItems="center" fillWidth>
@@ -584,19 +645,89 @@ function Body() {
       ${Header()}${Hero()}${Watch()}${Stats()}${Calendar()}${Feed()}${Footer()}
     </Column>`;
 }
-function tray() {
+var truncate = (text, max) => String(text).length > max ? `${String(text).slice(0, max - 1)}\u2026` : String(text);
+function daysLabel() {
   const s = state.status;
   const latest = s && s.latest;
   const days = (s && s.daysSinceLast != null ? s.daysSinceLast : null) ?? daysSince(s && s.lastResetAt || latest && latest.at || "");
+  if (days != null) {
+    const text = `${fmtDays(Math.max(0, days))}d`;
+    return text.length > 4 ? "999d" : text;
+  }
+  return state.error ? "!" : "\u2014";
+}
+function trayMenu(unread) {
+  const latest = state.status && state.status.latest;
+  const recent = state.resets.slice(0, MENU_COUNT);
+  return [
+    {
+      id: "agy-latest",
+      label: latest ? t("\u83DC\u5355\u6700\u65B0\u516C\u544A") : t("\u83DC\u5355\u65E0\u516C\u544A"),
+      ...latest && latest.at ? { subtitle: relTime(latest.at) } : {},
+      ...unread ? { badge: String(unread) } : {},
+      ...latest && latest.text ? { tooltip: unread ? t("\u83DC\u5355\u672A\u8BFB\u516C\u544A", unread) : truncate(latest.text, 80) } : {},
+      items: recent.length ? recent.map((r, index) => ({
+        id: `agy-reset-${r.id || index}`,
+        label: truncate(r.text || relTime(r.at), 60),
+        subtitle: relTime(r.at),
+        tooltip: absTime(r.at, state.tz === "utc"),
+        onClick: openSite
+      })) : [{ id: "agy-reset-empty", label: t("\u83DC\u5355\u65E0\u516C\u544A"), onClick: openSite }]
+    },
+    { id: "agy-open", label: t("\u83DC\u5355\u6253\u5F00\u5B98\u7F51"), onClick: openSite }
+  ];
+}
+var TRAY_CHART_WIDTH = 119;
+function trayContent() {
+  const counts = resetCounts();
+  const today = /* @__PURE__ */ new Date();
+  const points = [];
+  for (let back = TRAY_CHART_DAYS - 1; back >= 0; back -= 1) {
+    const day = new Date(today.getFullYear(), today.getMonth(), today.getDate() - back);
+    const key = `${day.getFullYear()}-${pad2(day.getMonth() + 1)}-${pad2(day.getDate())}`;
+    points.push({ x: TRAY_CHART_DAYS - 1 - back, y: counts.get(key) || 0 });
+  }
+  return {
+    type: "Row",
+    props: { width: TRAY_CHART_WIDTH, height: 22, alignItems: "center" },
+    children: [{
+      type: "Chart",
+      props: { width: TRAY_CHART_WIDTH, height: 22, type: "area", strokeWidth: 1, series: [{ points }] }
+    }]
+  };
+}
+function tray() {
+  const latest = state.status && state.status.latest;
   const item = {
+    id: "agy-resets",
     icon: ANTIGRAVITY_ICON,
     iconTemplate: true,
-    title: days != null ? `${fmtDays(days)}d` : state.error ? "!" : "\u2014",
+    title: daysLabel(),
     tooltip: latest && latest.text ? `AGY Resets \xB7 ${t("\u6258\u76D8\u6700\u8FD1\u91CD\u7F6E")}${relTime(latest.at)} \xB7 ${latest.text.slice(0, 60)}` : "AGY Resets",
-    menu: [{ label: t("\u83DC\u5355\u6253\u5F00\u5B98\u7F51"), onClick: openSite }]
+    menu: trayMenu(unreadCount())
   };
+  if (state.trayContent) item.content = trayContent();
   if (!state.status && state.error) item.error = state.error;
   return item;
+}
+function notch() {
+  const latest = state.status && state.status.latest;
+  const out = {
+    compact: { trailing: daysLabel() },
+    expanded: html`<Column gap=${6} padding=${[8, 12]} fillWidth background=${C.PAPER}>
+      <Row gap=${6} alignItems="center" wrap>
+        ${TX(t("\u6700\u65B0\u91CD\u7F6E\u6807\u9898"), { fontSize: 10, textColor: C.MUTED, singleLine: true })}
+        ${latest && latest.at ? TX(relTime(latest.at), { fontSize: 13, fontWeight: 700, singleLine: true }) : TX(t("\u6682\u65E0\u6570\u636E"), { fontSize: 12, fontWeight: 600, singleLine: true })}
+        ${latest ? Badges(latest) : null}
+      </Row>
+      ${latest && latest.text ? TX(truncate(latest.text, 120), { fontSize: 11, lineHeight: 1.35 }) : null}
+      <Row center fillWidth padding=${[2, 0, 0, 0]}>
+        <Button onClick=${openSite}>${t("\u83DC\u5355\u6253\u5F00\u5B98\u7F51")}</Button>
+      </Row>
+    </Column>`
+  };
+  if (state.activity && state.activity.expiresAt > Date.now()) out.activity = state.activity;
+  return out;
 }
 function panel() {
   const inner = isSharing() ? html`<Column fillWidth height=${SHOT_HEIGHT} background=${C.PAPER}>${Body()}</Column>` : html`<Scroll grow=${1} basis=${0} fillWidth>${Body()}</Scroll>`;
@@ -606,15 +737,21 @@ function panel() {
 
 // src/main.js
 var main_default = {
+  // 周期刷新；系统休眠唤醒时宿主也会带 env.reason === "resume" 走这里，同样需要刷新
   async scheduled(env) {
     await refresh(env);
   },
   render() {
-    return { tray: tray(), panel: panel() };
+    return { tray: tray(), notch: notch(), panel: panel() };
   },
   event(name, payload) {
-    if (name === "lifecycle" && payload && payload.type === "expand" && !loading() && phase() === "ready") {
-      if (Date.now() - state.lastLoadedAt > 12e4) reload();
+    if (name === "system") {
+      if (payload && payload.type === "power.resume") reload();
+      return;
+    }
+    if (name === "lifecycle" && payload && payload.type === "expand") {
+      markRead();
+      if (!loading() && phase() === "ready" && Date.now() - state.lastLoadedAt > 12e4) reload();
     }
   }
 };

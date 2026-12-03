@@ -10,12 +10,12 @@ Antigravity 额度什么时候重置，你不用再盯着官网刷新。
 
 点开下面的链接，再打开下载好的文件即可 —— Metrix.Bar 直接导入 `.bar`。
 
-- [`agy-resets.bar`](https://cdn.jsdelivr.net/gh/0tt0/agyresets-bar@v0.3.1/agy-resets.bar)
+- [`agy-resets.bar`](https://cdn.jsdelivr.net/gh/0tt0/agyresets-bar@v0.4.0/agy-resets.bar)
 
 也可以把下面这行粘到浏览器地址栏，直接从 CDN 导入：
 
 ```text
-metrixbar://install?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2F0tt0%2Fagyresets-bar%40v0.3.1%2Fagy-resets.bar&sha256=ac85b3007f28538b6446240ae9d3f25d056e1ca23e268d8b68696245c388913f
+metrixbar://install?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2F0tt0%2Fagyresets-bar%40v0.4.0%2Fagy-resets.bar&sha256=c5e14278f3f8610358831242ba1f729746ac823e86dc999987979b48debd1fe1
 ```
 
 GitHub 渲染 Markdown 时会剥离自定义协议，所以这里以可复制文本给出。
@@ -29,6 +29,8 @@ GitHub 渲染 Markdown 时会剥离自定义协议，所以这里以可复制文
 - **近四个月日历**，看到节奏而不只是最新一次。
 - **与官网首页对齐的统计**：重置次数、平均间隔、最长间隔。
 - **新公告才发通知**，刚装完不会蹦出过期的；点击通知直达公告原文。
+- **托盘菜单回答「最近有什么」**：最新公告加相对时间与未读数，最近 3 条一笔可达官网，macOS 还能在菜单栏直接看 30 天重置点阵。
+- **刘海党（Plus）**：不展开就能看到距上次重置几天，展开是最新公告摘要加直达官网。
 - **断网或重启后显示缓存的上次数据**，并标注上次失败。
 - **点一下把面板截图复制到剪贴板**。
 
@@ -36,7 +38,7 @@ GitHub 渲染 Markdown 时会剥离自定义协议，所以这里以可复制文
 
 ## 补充说明
 
-每 2 分钟刷新一次；请求失败会保留上一次的数据并给出重试，不会变成空面板。请求直连 `agyresets.com`，本机需要能访问该域名。提醒默认开启，可在看板设置里关闭。
+每 2 分钟刷新一次；请求失败会保留上一次的数据并给出重试，不会变成空面板。请求直连 `agyresets.com`，本机需要能访问该域名。提醒默认开启；在看板设置里关掉后，新公告只静默记录、不再弹出。电池供电时暂停周期刷新，唤醒电脑后立即补拉一次。
 
 ## 开发
 

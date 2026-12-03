@@ -7,7 +7,7 @@
 ```
 src/
 ├─ main.js        Worker 入口：scheduled / render / event
-├─ store.js       状态与四个状态机
+├─ store.js       状态与五个状态机
 ├─ api.js         取数：ofetch + destr，形状归一（含 models / plans / trigger）
 ├─ time.js        dayjs 格式化（相对时间 / 绝对时间 / 月份标签）
 ├─ icons.js       lucide 内联图标 + Antigravity 官方 mark
@@ -33,6 +33,7 @@ src/
 | phase | 派生 | `ready` / `loading` / `problem` | 有数据就是 ready（错误降级为横幅） |
 | tz | `tz` | `local` / `utc` | 时间显示时区，localStorage 持久化 |
 | notify | `seenId` | 已武装 / 未武装 | 首次只记录最新公告 id（不通知），之后 id 变化才提醒 |
+| read | `readId` | 未读 / 已读 | 比 `readId` 新的公告算未读（托盘 badge）；面板展开即已读，localStorage 持久化 |
 | share | `sharing` | `true` / `false` | 截图前先切「分享态」渲染完整内容，截完恢复 |
 
 ## 徽章
@@ -54,8 +55,10 @@ src/
 ```sh
 pnpm install
 pnpm build      # src/ → agy-resets.bar
-pnpm check      # XML、脚本语法、与 src/ 构建一致
+pnpm check      # XML、脚本语法、与 src/ 构建一致、apis 与调用点审计
 ```
+
+`--check` 的 apis 审计：`build.mjs` 里的 `METRIX_APIS` / `HOST_GLOBALS` 把 `$metrix.*`、`new Notification`、`navigator.clipboard`、`localStorage`、`matchMedia`、`globalThis.caches` 映射到 apis 名，与 `<script apis="…">` 取差集。缺声明或未登记的调用点会让 check 失败并打印 `文件:行号`，“声明未用”只提示。
 
 ## 宿主能力边界（实测）
 
@@ -65,6 +68,10 @@ pnpm check      # XML、脚本语法、与 src/ 构建一致
 - **自定义请求头会炸**：只传 `Accept`，别传 `User-Agent`。
 - **截图必须先等面板 commit**：同步直调 `$metrix.panel.screenshot` 会报 context canceled。
 - **分享态高度固定**（`SHOT_HEIGHT`）：常规面板 600 高 + `Scroll` 会裁掉内容。
+- **托盘迷你图只有 macOS**：`$metrix.caniuse("render.tray.content")` 返回 **Promise**，在 `load()` 里 `await` 后写进 `state.trayContent`，render 只同步读布尔值；false 就不返回 `content`，`title` / `icon` 必须保留降级。
+- **`tray.content` 不是面板组件树**：根节点是 `{ type, props: { width, height: 22 }, children }`，只能用 `Row` / `Column` / `Text` / `Spacer` / `Icon` / `Chart`，没有 `Box`、`background`、`radius`（现用 1 Row + 1 Chart 面积图，119×22）。
+- **刘海**：根属性 `notch="true"`，`render().notch` 的 `compact.trailing` ≤ 4 字符，`activity` 存活 ≤ 8h（现用 30 分钟）。
+- **`pause-on-battery="true"` 只停周期刷新**：休眠唤醒走 `event("system", {type:"power.resume"})` 或 `scheduled` 的 `env.reason === "resume"`，两条路径都要补拉。
 
 ## 截图
 

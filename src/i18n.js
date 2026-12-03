@@ -67,6 +67,9 @@ const I18N = {
     "截图成功": "已复制截图",
     "截图失败": msg => "截图失败：" + msg,
     "托盘最近重置": "最近重置 ",
+    "菜单最新公告": "最新公告",
+    "菜单无公告": "暂无公告",
+    "菜单未读公告": n => n + " 条未读",
     "菜单打开官网": "打开 agyresets.com",
   },
   en: {
@@ -116,6 +119,9 @@ const I18N = {
     "截图成功": "Screenshot copied",
     "截图失败": msg => "Screenshot failed: " + msg,
     "托盘最近重置": "last reset ",
+    "菜单最新公告": "Latest announcement",
+    "菜单无公告": "No announcements",
+    "菜单未读公告": n => n + " unread",
     "菜单打开官网": "Open agyresets.com",
   },
 };
