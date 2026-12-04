@@ -58,6 +58,8 @@ pnpm build      # src/ → agy-resets.bar
 pnpm check      # XML、脚本语法、与 src/ 构建一致、apis 与调用点审计
 ```
 
+- `pnpm-workspace.yaml` 的 `allowBuilds: esbuild` 是 pnpm 12 的构建脚本授权；`package.json` 里的 `pnpm.onlyBuiltDependencies` 在 pnpm 12 已被忽略（实测打 WARN），不要再往 package.json 里加。
+
 `--check` 的 apis 审计：`build.mjs` 里的 `METRIX_APIS` / `HOST_GLOBALS` 把 `$metrix.*`、`new Notification`、`navigator.clipboard`、`localStorage`、`matchMedia`、`globalThis.caches` 映射到 apis 名，与 `<script apis="…">` 取差集。缺声明或未登记的调用点会让 check 失败并打印 `文件:行号`，“声明未用”只提示。
 
 ## 宿主能力边界（实测）
