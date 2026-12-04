@@ -15,7 +15,7 @@ Open the link, then open the downloaded file — Metrix.Bar imports `.bar` files
 Or paste this into your browser's address bar to import straight from the CDN:
 
 ```text
-metrixbar://install?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2F0tt0%2Fagyresets-bar%40v0.4.0%2Fagy-resets.bar&sha256=c5e14278f3f8610358831242ba1f729746ac823e86dc999987979b48debd1fe1
+metrixbar://install?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2F0tt0%2Fagyresets-bar%40v0.4.0%2Fagy-resets.bar&sha256=02cdd6b324188495bad932a3676a87cee17e24918e0e4ca8fd1102423d3938fa
 ```
 
 GitHub strips custom schemes from rendered Markdown, so that link is copyable text rather than a clickable anchor.

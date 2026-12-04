@@ -45,7 +45,6 @@ var API = "https://agyresets.com/api/v1";
 var SITE = "https://agyresets.com";
 var FEED_COUNT = 3;
 var MENU_COUNT = 3;
-var TRAY_CHART_DAYS = 30;
 var ACTIVITY_MS = 30 * 6e4;
 
 // src/i18n.js
@@ -252,8 +251,6 @@ var state = {
   // 通知武装
   readId: "",
   // 已读基线（未读 = 比它新的条数）
-  trayContent: false,
-  // 托盘点阵/迷你图能力（render 只同步读布尔值）
   notifyEnabled: true,
   // 「新重置提醒」开关的缓存（reload() 不带 env，不能现场读 inputs）
   activity: null,
@@ -290,13 +287,6 @@ var unreadCount = () => {
   const index = state.resets.findIndex((item) => item.id === state.readId);
   return index < 0 ? 0 : index;
 };
-var supports = async (feature) => {
-  try {
-    return typeof $metrix.caniuse === "function" && Boolean(await $metrix.caniuse(feature));
-  } catch {
-    return false;
-  }
-};
 var phase = () => state.status ? "ready" : state.fetch === "error" ? "problem" : "loading";
 var openSite = () => $metrix.openURL(SITE);
 function setTz(value) {
@@ -313,7 +303,6 @@ function markRead() {
 }
 var inflight = null;
 async function load(env) {
-  state.trayContent = await supports("render.tray.content");
   if (env && env.inputs) state.notifyEnabled = env.inputs.notifyEnabled !== false;
   try {
     setLang(await $metrix.system("app.locale"));
@@ -677,25 +666,6 @@ function trayMenu(unread) {
     { id: "agy-open", label: t("\u83DC\u5355\u6253\u5F00\u5B98\u7F51"), onClick: openSite }
   ];
 }
-var TRAY_CHART_WIDTH = 119;
-function trayContent() {
-  const counts = resetCounts();
-  const today = /* @__PURE__ */ new Date();
-  const points = [];
-  for (let back = TRAY_CHART_DAYS - 1; back >= 0; back -= 1) {
-    const day = new Date(today.getFullYear(), today.getMonth(), today.getDate() - back);
-    const key = `${day.getFullYear()}-${pad2(day.getMonth() + 1)}-${pad2(day.getDate())}`;
-    points.push({ x: TRAY_CHART_DAYS - 1 - back, y: counts.get(key) || 0 });
-  }
-  return {
-    type: "Row",
-    props: { width: TRAY_CHART_WIDTH, height: 22, alignItems: "center" },
-    children: [{
-      type: "Chart",
-      props: { width: TRAY_CHART_WIDTH, height: 22, type: "area", strokeWidth: 1, series: [{ points }] }
-    }]
-  };
-}
 function tray() {
   const latest = state.status && state.status.latest;
   const item = {
@@ -706,7 +676,6 @@ function tray() {
     tooltip: latest && latest.text ? `AGY Resets \xB7 ${t("\u6258\u76D8\u6700\u8FD1\u91CD\u7F6E")}${relTime(latest.at)} \xB7 ${latest.text.slice(0, 60)}` : "AGY Resets",
     menu: trayMenu(unreadCount())
   };
-  if (state.trayContent) item.content = trayContent();
   if (!state.status && state.error) item.error = state.error;
   return item;
 }

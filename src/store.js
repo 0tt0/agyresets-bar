@@ -24,7 +24,6 @@ export const state = {
   lastLoadedAt: 0,
   seenId: "",        // 通知武装
   readId: "",        // 已读基线（未读 = 比它新的条数）
-  trayContent: false, // 托盘点阵/迷你图能力（render 只同步读布尔值）
   notifyEnabled: true, // 「新重置提醒」开关的缓存（reload() 不带 env，不能现场读 inputs）
   activity: null,    // 刘海 activity：{ id, expiresAt }
   tz: "local",
@@ -62,10 +61,6 @@ export const unreadCount = () => {
   return index < 0 ? 0 : index;
 };
 
-/** 宿主能力探测：$metrix.caniuse 返回 Promise，必须在 load 里 await；不存在或抛错都按不支持处理 */
-export const supports = async feature => {
-  try { return typeof $metrix.caniuse === "function" && Boolean(await $metrix.caniuse(feature)); } catch { return false; }
-};
 
 /** 有数据就照常显示（失败降级为横幅）；没数据则加载或报错 */
 export const phase = () => (state.status ? "ready" : state.fetch === "error" ? "problem" : "loading");
@@ -96,8 +91,6 @@ export function markRead() {
 let inflight = null;
 
 async function load(env) {
-  // 能力探测是异步的：只在 load 里 await 一次存进 state，render 里同步读（失败/未知一律 false）
-  state.trayContent = await supports("render.tray.content");
   // 通知开关也要缓存：面板展开 / power.resume / 手动刷新走的是不带 env 的 reload()，
   // 若在 notify 里直接读 env.inputs，那三条路径会退化成「开关为开」。
   if (env && env.inputs) state.notifyEnabled = env.inputs.notifyEnabled !== false;

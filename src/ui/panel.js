@@ -1,7 +1,7 @@
 // 面板与托盘：Header / Hero / Watch / Stats / Calendar / Feed / Footer。
 // 只做渲染；取数、状态与交互在 store.js。
 
-import { FEED_COUNT, H, MENU_COUNT, SHOT_HEIGHT, SITE, TRAY_CHART_DAYS, W } from "../constants.js";
+import { FEED_COUNT, H, MENU_COUNT, SHOT_HEIGHT, SITE, W } from "../constants.js";
 import { isSharing, loading, openSite, phase, reload, setTz, share, state, unreadCount } from "../store.js";
 import { ANTIGRAVITY_ICON } from "../icons.js";
 import { absTime, daysSince, fmtDays, hhmm, monthLabel, monthLabelWidth, pad2, relTime } from "../time.js";
@@ -262,35 +262,6 @@ function trayMenu(unread) {
   ];
 }
 
-const TRAY_CHART_WIDTH = 119;   // ≤120；宿主上限 240
-
-/**
- * 托盘迷你图：近 30 天重置密度。
- * tray.content 只支持 Row/Column/Text/Spacer/Icon/Chart，没有 Box、背景色和 radius，
- * 所以日历那种一天一格的色块点阵画不出来；改用 Chart 面积图表达同一份数据
- * （x = 天序 0..29，y = 当日重置条数），颜色跟随宿主模板图。
- * 根节点必须是带 type 的节点对象，尺寸放 props，height 固定 22（TrayContentRoot 约束）。
- */
-function trayContent() {
-  const counts = resetCounts();
-  const today = new Date();
-  const points = [];
-  for (let back = TRAY_CHART_DAYS - 1; back >= 0; back -= 1) {
-    const day = new Date(today.getFullYear(), today.getMonth(), today.getDate() - back);
-    const key = `${day.getFullYear()}-${pad2(day.getMonth() + 1)}-${pad2(day.getDate())}`;
-    points.push({ x: TRAY_CHART_DAYS - 1 - back, y: counts.get(key) || 0 });
-  }
-  // 1 个 Row + 1 个 Chart = 2 节点，远低于 64 上限
-  return {
-    type: "Row",
-    props: { width: TRAY_CHART_WIDTH, height: 22, alignItems: "center" },
-    children: [{
-      type: "Chart",
-      props: { width: TRAY_CHART_WIDTH, height: 22, type: "area", strokeWidth: 1, series: [{ points }] },
-    }],
-  };
-}
-
 export function tray() {
   const latest = state.status && state.status.latest;
   const item = {
@@ -301,8 +272,7 @@ export function tray() {
     tooltip: latest && latest.text ? `AGY Resets · ${t("托盘最近重置")}${relTime(latest.at)} · ${latest.text.slice(0, 60)}` : "AGY Resets",
     menu: trayMenu(unreadCount()),
   };
-  // macOS 才有托盘迷你图；能力由 load() 异步探测后写进 state.trayContent，不支持时只留 title/icon
-  if (state.trayContent) item.content = trayContent();
+  // 菜单栏保持极简：只有天数（+ 图标/tooltip/menu），不嵌迷你图
   if (!state.status && state.error) item.error = state.error;
   return item;
 }
