@@ -3,7 +3,7 @@
 
 import { FEED_COUNT, H, MENU_COUNT, SHOT_HEIGHT, SITE, W } from "../constants.js";
 import { isSharing, loading, openSite, phase, reload, setTz, share, state, unreadCount } from "../store.js";
-import { ANTIGRAVITY_ICON } from "../icons.js";
+import { ANTIGRAVITY_MARK } from "../icons.js";
 import { absTime, daysSince, fmtDays, hhmm, monthLabel, monthLabelWidth, pad2, relTime } from "../time.js";
 import { t } from "../i18n.js";
 import { C, Icon, IconButton, ScopeBadge, TX, card, html, swatch, triggerLabel } from "./theme.js";
@@ -266,7 +266,7 @@ export function tray() {
   const latest = state.status && state.status.latest;
   const item = {
     id: "agy-resets",
-    icon: ANTIGRAVITY_ICON,
+    icon: ANTIGRAVITY_MARK,
     iconTemplate: true,
     title: daysLabel(),
     tooltip: latest && latest.text ? `AGY Resets · ${t("托盘最近重置")}${relTime(latest.at)} · ${latest.text.slice(0, 60)}` : "AGY Resets",
