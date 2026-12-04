@@ -34,7 +34,7 @@ The dashboard language follows your Metrix.Bar display language — Chinese for 
 - **Cached data after a restart or offline**: the last good data is shown, marked as last failed.
 - **One-click screenshot sharing.**
 
-![The AGY Resets panel: latest reset, stats, a four-month calendar and recent announcements](screenshot-en.webp)
+![The AGY Resets panel: latest reset, stats, a four-month calendar and recent announcements](docs/screenshot-en.webp)
 
 ## Good to know
 
