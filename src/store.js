@@ -41,6 +41,8 @@ const write = (key, value) => {
 const cached = read(SNAP_KEY, null);
 if (cached && cached.status) {
   state.status = cached.status;
+  // 重启后用上次收到的公告作基线，已读标记可能落后于它。
+  state.seenId = cached.status.latest?.id || "";
   state.resets = cached.resets || [];
   state.lastLoadedAt = cached.at || 0;
   state.fetch = "ready";
