@@ -32,7 +32,7 @@ src/
 | fetch | `fetch` | `idle` / `loading` / `ready` / `error` | `inflight` Promise 去重；失败保留旧数据 |
 | phase | 派生 | `ready` / `loading` / `problem` | 有数据就是 ready（错误降级为横幅） |
 | tz | `tz` | `local` / `utc` | 时间显示时区，localStorage 持久化 |
-| notify | `seenId` | 已武装 / 未武装 | 首次只记录最新公告 id（不通知），之后 id 变化才提醒 |
+| notify | `seenId` | 已武装 / 未武装 | 重启从快照恢复，首次无快照时只记录最新公告 id（不通知），之后 id 变化才提醒 |
 | read | `readId` | 未读 / 已读 | 比 `readId` 新的公告算未读（托盘 badge）；面板展开即已读，localStorage 持久化 |
 | share | `sharing` | `true` / `false` | 截图前先切「分享态」渲染完整内容，截完恢复 |
 

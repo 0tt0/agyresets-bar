@@ -9,10 +9,10 @@ import { join } from "node:path";
 import { ANTIGRAVITY_ICON } from "./src/brand.js";
 
 const OUT = "agy-resets.bar";
-const VERSION = "0.4.0";
+const VERSION = "0.4.1";
 
 // 宿主能力声明：必须与 src/ 里的实际调用点对得上（--check 的 apis 审计会校验）
-const APIS = ["screenshot", "clipboard", "shell", "notification", "app"];
+const APIS = ["screenshot", "clipboard", "shell", "notification", "app", "localStorage"];
 
 async function bundle() {
   const result = await build({
@@ -41,6 +41,7 @@ const template = js => `<bar protocol-version="0"
      license="Apache-2.0"
      category="ai"
      refresh="2m"
+     keep-alive="true"
      placements="menubar"
      open-mode="flyout"
      pause-on-battery="true"
@@ -114,7 +115,7 @@ const HOST_GLOBALS = [
   { name: "new Notification", re: /\bnew\s+Notification\b/, api: "notification" },
   { name: "navigator.clipboard", re: /\bnavigator\.clipboard\b/, api: "clipboard" },
   { name: "globalThis.caches", re: /\bglobalThis\.caches\b/, api: "caches" },
-  { name: "globalThis.localStorage", re: /\blocalStorage\b/ },
+  { name: "globalThis.localStorage", re: /\blocalStorage\b/, api: "localStorage" },
   { name: "matchMedia", re: /\bmatchMedia\b/ },
 ];
 
