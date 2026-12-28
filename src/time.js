@@ -2,10 +2,12 @@
 
 import dayjs from "https://esm.sh/dayjs";
 import relativeTime from "https://esm.sh/dayjs/plugin/relativeTime";
+import utcPlugin from "https://esm.sh/dayjs/plugin/utc";
 import "https://esm.sh/dayjs/locale/zh-cn";
 import { LANG } from "./i18n.js";
 
 dayjs.extend(relativeTime);
+dayjs.extend(utcPlugin);
 
 const at = value => dayjs(value).locale(LANG() === "zh" ? "zh-cn" : "en");
 

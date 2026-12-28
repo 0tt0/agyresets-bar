@@ -218,8 +218,10 @@ async function fetchAll() {
 // src/time.js
 import dayjs from "https://esm.sh/dayjs";
 import relativeTime from "https://esm.sh/dayjs/plugin/relativeTime";
+import utcPlugin from "https://esm.sh/dayjs/plugin/utc";
 import "https://esm.sh/dayjs/locale/zh-cn";
 dayjs.extend(relativeTime);
+dayjs.extend(utcPlugin);
 var at = (value) => dayjs(value).locale(LANG() === "zh" ? "zh-cn" : "en");
 var relTime = (iso) => at(iso).isValid() ? at(iso).fromNow() : "\u2014";
 var absTime = (iso, utc = false) => {
