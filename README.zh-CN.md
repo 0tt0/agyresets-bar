@@ -12,12 +12,12 @@
 
 打开下面的链接，再打开下载到的文件即可——Metrix.Bar 能直接导入 `.bar` 看板。
 
-- [`agy-resets.bar`](https://cdn.jsdelivr.net/gh/0tt0/agyresets-bar@v0.4.1/agy-resets.bar)
+- [`agy-resets.bar`](https://cdn.jsdelivr.net/gh/0tt0/agyresets-bar@v0.4.2/agy-resets.bar)
 
 或者把下面这串粘到浏览器地址栏，直接从 CDN 导入：
 
 ```text
-metrixbar://install?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2F0tt0%2Fagyresets-bar%40v0.4.1%2Fagy-resets.bar&sha256=518a53f28f51b7c5ade2cdb8543323d3f87e4d4e4ed9b812154bf61d010a0b98
+metrixbar://install?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2F0tt0%2Fagyresets-bar%40v0.4.2%2Fagy-resets.bar&sha256=bb9153c820d57bb2c178faaea78fbe3ca5deda9c44c1d2a2fbf0734f51bb4df3
 ```
 
 GitHub 会过滤掉 Markdown 里的自定义 scheme，所以这行是待复制的文本而不是可点的链接。

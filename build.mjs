@@ -9,7 +9,7 @@ import { join } from "node:path";
 import { ANTIGRAVITY_ICON } from "./src/brand.js";
 
 const OUT = "agy-resets.bar";
-const VERSION = "0.4.1";
+const VERSION = "0.4.2";
 
 // 宿主能力声明：必须与 src/ 里的实际调用点对得上（--check 的 apis 审计会校验）
 const APIS = ["screenshot", "clipboard", "shell", "notification", "app", "localStorage"];
